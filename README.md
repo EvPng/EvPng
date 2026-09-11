@@ -7,4 +7,3 @@ Before that, computational design and machine learning research at Harvard, and 
 - [evpeng.com](https://www.evpeng.com) — projects and writing
 - [npm](https://www.npmjs.com/~evpng) — published UI components
 
-Most of my recent work is private. What's here is research and personal projects.
